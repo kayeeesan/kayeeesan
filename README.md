@@ -1,16 +1,15 @@
-## Hi there 👋
+I started my career focused on front-end development, mainly building user interfaces with Vue.js. But along the way, I expanded my skills to handle every layer of a modern application — from backend logic to deployment.
 
-<!--
-**kayeeesan/kayeeesan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Today, I work across the entire stack, managing projects that combine:
 
-Here are some ideas to get you started:
+●🧩Laravel for backend APIs, authentication, and data management
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+●🎨Vue.js for reactive, dynamic interfaces and chart visualizations
+
+●🔄Database Sync Logic for offline-first operation between local and main servers
+
+●🌐Multi-server Communication using UUID-based models and API synchronization
+
+●💾PHPDesktop packaging to deploy web apps as standalone desktop applications
+
+My journey taught me how to adapt, learn fast, and design practical solutions — even in complex systems. I may have applied as a front-end developer, but now I can confidently build, sync, and deploy full-stack systems end-to-end.
